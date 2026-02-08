@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI SIGNAL ONLINE</title>
+    <style>
+        body { background: #000; color: #0f0; text-align: center; font-family: sans-serif; padding: 20px; }
+        .card { border: 2px solid #0f0; padding: 20px; border-radius: 20px; box-shadow: 0 0 15px #0f0; background: #111; }
+        input { width: 80%; padding: 12px; margin: 15px 0; background: #222; border: 1px solid #0f0; color: #fff; border-radius: 10px; font-size: 18px; }
+        button { width: 90%; padding: 15px; background: #0f0; border: none; font-weight: bold; border-radius: 10px; cursor: pointer; font-size: 16px; }
+        #res { font-size: 35px; margin: 20px; color: gold; font-weight: bold; }
+        .numbers { color: #00eaff; font-size: 20px; letter-spacing: 5px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h3>AI SIGNAL BOT v3.0</h3>
+        <p>Pichle 3 Results Daalo (B/S)</p>
+        <input type="text" id="inp" placeholder="Example: BSB" maxlength="3">
+        <button onclick="check()">GENERATE SIGNAL</button>
+        <div id="res">-- --</div>
+        <div id="nums" class="numbers">-- -- --</div>
+        <p style="font-size: 10px; color: #444; margin-top: 20px;">GitHub Secure Server Connected</p>
+    </div>
+
+    <script>
+        function check() {
+            let s = document.getElementById('inp').value.toUpperCase();
+            let r = document.getElementById('res');
+            let n = document.getElementById('nums');
+            if(s.length < 2) return alert("Kam se kam 2 result daalo!");
+            
+            let last = s.charAt(s.length-1);
+            let prediction = "";
+            let bestNums = "";
+
+            if(s.endsWith("BB") || s.endsWith("SS")) {
+                prediction = (last === "B") ? "SMALL" : "BIG";
+                bestNums = (prediction === "BIG") ? "6, 8, 9" : "1, 2, 4";
+            } else {
+                prediction = (last === "B") ? "BIG" : "SMALL";
+                bestNums = (prediction === "BIG") ? "5, 7, 9" : "0, 3, 4";
+            }
+
+            r.innerText = "NEXT: " + prediction;
+            r.style.color = (prediction === "BIG") ? "yellow" : "#00eaff";
+            n.innerText = bestNums;
+        }
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI SIGNAL ONLINE</title>
+    <style>
+        body { background: #000; color: #0f0; text-align: center; font-family: sans-serif; padding: 20px; }
+        .card { border: 2px solid #0f0; padding: 20px; border-radius: 20px; box-shadow: 0 0 15px #0f0; background: #111; }
+        input { width: 80%; padding: 12px; margin: 15px 0; background: #222; border: 1px solid #0f0; color: #fff; border-radius: 10px; font-size: 18px; }
+        button { width: 90%; padding: 15px; background: #0f0; border: none; font-weight: bold; border-radius: 10px; cursor: pointer; font-size: 16px; }
+        #res { font-size: 35px; margin: 20px; color: gold; font-weight: bold; }
+        .numbers { color: #00eaff; font-size: 20px; letter-spacing: 5px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h3>AI SIGNAL BOT v3.0</h3>
+        <p>Pichle 3 Results Daalo (B/S)</p>
+        <input type="text" id="inp" placeholder="Example: BSB" maxlength="3">
+        <button onclick="check()">GENERATE SIGNAL</button>
+        <div id="res">-- --</div>
+        <div id="nums" class="numbers">-- -- --</div>
+        <p style="font-size: 10px; color: #444; margin-top: 20px;">GitHub Secure Server Connected</p>
+    </div>
+
+    <script>
+        function check() {
+            let s = document.getElementById('inp').value.toUpperCase();
+            let r = document.getElementById('res');
+            let n = document.getElementById('nums');
+            if(s.length < 2) return alert("Kam se kam 2 result daalo!");
+            
+            let last = s.charAt(s.length-1);
+            let prediction = "";
+            let bestNums = "";
+
+            if(s.endsWith("BB") || s.endsWith("SS")) {
+                prediction = (last === "B") ? "SMALL" : "BIG";
+                bestNums = (prediction === "BIG") ? "6, 8, 9" : "1, 2, 4";
+            } else {
+                prediction = (last === "B") ? "BIG" : "SMALL";
+                bestNums = (prediction === "BIG") ? "5, 7, 9" : "0, 3, 4";
+            }
+
+            r.innerText = "NEXT: " + prediction;
+            r.style.color = (prediction === "BIG") ? "yellow" : "#00eaff";
+            n.innerText = bestNums;
+        }
+    </script>
+</body>
+</html>
